@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Project Titan</title>
+<meta name="claude:search" content="Project Titan: a playable tactical first-person shooter in the browser. Five against five Ignition rounds and team deathmatch against bots on the map Cradle, a practice range, three agents, eight weapons with learnable recoil, full settings and local progression. Needs a mouse and keyboard.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A tactical first-person shooter set in a drydock where a dismantled Titan still hums. Play Ignition or team deathmatch against bots, or practice in the Proving hall.">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#14201e">
+<link rel="icon" href="assets/ui/icon.png">
+<link rel="preload" href="assets/fonts/display.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="gl"></canvas>
+<div id="app"></div>
+<div id="boot"><div class="logo">Project Titan</div><div class="bar"><i id="bootbar"></i></div><p id="boottext" role="status">Loading</p></div>
+<noscript><p style="position:fixed;inset:0;display:grid;place-items:center;color:#ece7da">This game needs JavaScript.</p></noscript>
+<script type="module" src="app.js"></script>
+</body>
+</html>
